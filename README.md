@@ -31,3 +31,6 @@ The purpose of creating this software was to improve my understanding of how gam
 - Add the option to change the difficulty of the game
 - Add the option to resize the game window
 - Keep track of the high score
+
+
+malo qlia
